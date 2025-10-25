@@ -1,0 +1,1 @@
+Política de Privacidade do App LocaSmartPro Locatário
